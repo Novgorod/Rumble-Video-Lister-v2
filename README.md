@@ -23,7 +23,7 @@ Rumble now enforces tight rate limits for anonymous requests on the embed API an
 
 ### Update 12/2026
 
-The rate limits have been tightened again across the entire site to a maximum of about 5 requests per second (per IP address) of sustained load (higher surge loads are possible). Depending on your connection latency, only 1-2 threads are feasible and HTTP 429 errors can occasionally occur even in single-threaded operation. The updated code can now handle HTTP 429 errors somewhat gracefully and automatically retry to fetch the data with a progressive delay between retries (up to 5 minutes).
+The rate limits have been tightened again across the entire site to a maximum of about 5 requests per second (per IP address) of sustained load (higher surge loads are possible). Depending on your connection latency, only 1-2 threads are feasible and HTTP 429 errors can occasionally occur even in single-threaded operation. The updated code can now handle HTTP 429 errors somewhat gracefully by automatically re-fetching the data with a progressive delay between retries (up to 5 minutes).
 
 ## Required software / packages
 
