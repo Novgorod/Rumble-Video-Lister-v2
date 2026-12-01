@@ -19,7 +19,11 @@ The scan can be optionally logged to a text file and is automatically stopped as
 
 ### Update 07/2026
 
-Rumble now enforces tight rate limits for anonymous requests on the embed API and bans your IP (with a Cloudflare auth challenge) for a few minutes if you exceed the limit. 4 parallel threads on a low-latency connection seems to be currently the maximum which is still safely within the rate limit. Your maximum thread number may vary based on your connection speed, latency, and processing power. If you keep getting HTTP 429 errors (too many requests), wait some minutes for the IP ban to cool down and try lowering the thread number.
+Rumble now enforces tight rate limits for anonymous requests on the embed API and bans your IP address (with a Cloudflare auth challenge) for a few minutes if you exceed the limit. 4 parallel threads on a low-latency connection seems to be currently the maximum which is still safely within the rate limit. Your maximum thread number may vary based on your connection speed, latency, and processing power. If you keep getting HTTP 429 errors (too many requests), wait some minutes for the IP ban to cool down and try lowering the thread number.
+
+### Update 12/2026
+
+The rate limits have been tightened again across the entire site to a maximum of about 5 requests per second (per IP address) of sustained load (higher surge loads are possible). Depending on your connection latency, only 1-2 threads are feasible and HTTP 429 errors can occasionally occur even in single-threaded operation. The updated code can now handle 429 errors somewhat gracefully and automatically retry to fetch the data with a progressive delay between retries (up to 5 minutes).
 
 ## Required software / packages
 
