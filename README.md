@@ -37,4 +37,4 @@ The code should run on all supported Labview platforms, but it was only tested o
 
 ## Building
 
-The repository contains a Labview project file with a build specification for a standalone executable on Windows (.exe). Verify the correct paths in the build specification, (re-)save the project file to create the .aliases file, and build the specification. Building standalone applications requires the full Labview development environment.
+The repository contains a Labview project file with a build specification for a standalone executable on Windows (.exe). Verify the correct paths in the build specification, (re-)save the project file which automatically creates the .aliases file, and build the specification. Building standalone applications requires the full Labview development environment.
